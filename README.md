@@ -4,7 +4,7 @@ A portfolio project that shows why a live AI agent should not call a slow upstre
 
 ## Related Article
 
-This mini-project proves the execution claims in the article: [Asynchronous ETL Pipelines for AI Agents](https://github.com/felipehbr14/professional-aura/blob/main/topics/01-asynchronous-etl-pipelines/01-asynchronous-etl-pipelines-article.md)
+This project proves the execution claims in the article: [Asynchronous ETL Pipelines for AI Agents](https://github.com/felipehbr14/professional-aura/blob/main/topics/01-asynchronous-etl-pipelines/01-asynchronous-etl-pipelines-article.md)
 
 ## What recruiters should see in 30 seconds
 
