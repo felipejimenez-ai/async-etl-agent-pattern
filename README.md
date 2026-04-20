@@ -15,8 +15,6 @@ This mini-project proves the execution claims in the article: [Asynchronous ETL 
 
 ## Architecture
 
-![alt text](assets\images\architecture.png)
-
 ```mermaid
 flowchart LR
     U[User query] --> S[Fast /search endpoint]
