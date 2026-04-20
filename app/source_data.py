@@ -1,0 +1,42 @@
+SOURCE_DOCTORS = [
+    {
+        "id": "doc-001",
+        "name": "Dr. Laura Mendoza",
+        "specialty": "Orthopedics",
+        "city": "Bogota",
+        "bio": "Treats spine pain, sports injuries, and joint recovery.",
+        "available_in_days": 2,
+    },
+    {
+        "id": "doc-002",
+        "name": "Dr. Mateo Ruiz",
+        "specialty": "Neurology",
+        "city": "Bogota",
+        "bio": "Handles nerve pain, migraines, and neurological evaluations.",
+        "available_in_days": 4,
+    },
+    {
+        "id": "doc-003",
+        "name": "Dr. Sofia Herrera",
+        "specialty": "Family Medicine",
+        "city": "Medellin",
+        "bio": "General practice physician for first triage and follow-up care.",
+        "available_in_days": 1,
+    },
+    {
+        "id": "doc-004",
+        "name": "Dr. Andres Pardo",
+        "specialty": "Orthopedics",
+        "city": "Bogota",
+        "bio": "Focuses on lower back pain and mobility rehabilitation.",
+        "available_in_days": 3,
+    },
+    {
+        "id": "doc-bad",
+        "name": "Broken Record",
+        "specialty": "",
+        "city": "Bogota",
+        "bio": "",
+        "available_in_days": 7,
+    },
+]
